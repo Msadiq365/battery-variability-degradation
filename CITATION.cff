@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Capacity fade under randomly switched charge rates: analysis code"
+version: 2.0.1
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/Msadiq365/battery-variability-degradation"
+authors:
+  - family-names: Sadiq
+    given-names: Muawiya
+    affiliation: "Federal University of Technology Babura, Nigeria"
+    email: msadiq.mec@futb.edu.ng
+  - family-names: Abdul
+    given-names: Aliyu Muhammad
+    affiliation: "Federal University of Technology Babura, Nigeria"
+keywords:
+  - lithium-ion battery
+  - capacity fade
+  - path dependence
+  - damage superposition
+  - renewable energy storage
+  - machine learning
+references:
+  - type: dataset
+    title: "Battery degradation dataset (fixed current profiles & arbitrary uses profiles)"
+    authors:
+      - family-names: Lu
+        given-names: Jiahuan
+    doi: 10.17632/kw34hhw7xg.3
+    year: 2022

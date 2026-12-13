@@ -1,0 +1,7 @@
+revision_outputs/
+revision_outputs_v5/
+*.pkl
+*.xlsx
+SUN_Minute*.csv
+__pycache__/
+.ipynb_checkpoints/
